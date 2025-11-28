@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="reset/reset.css">
+    <title>moon</title>
+</head>
+<body class="bitmap">
+  <!--pour le burger menu-->
+  <header class="container">
+    <nav class="navbar">
+      <div class="logo"><img src="images/logo.jpg"></div>
+      <div class="trait"></div>
+      <!-- Bouton burger -->
+      <div class="burger">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+
+      <!-- Liens de navigation -->
+      <ul class="nav-links">
+        <li><a href="index.html"><b>00</b> home</a></li>
+        <li class="active"><a href="moon.html"><b>01</b> destination</a></li>
+        <li><a href="Douglas Hurley.html"> <b>02</b> crew</a></li>
+        <li><a href="LAUNCH VEHICLE"> <b>03</b> technology</a></li>
+      </ul>
+    </nav>
+  </header>
+  <p class="titre"><b>01 </b>  Pick your destination</p>
+  <main class="main-content container">
+<div class="destination-tabs">
+  <ul>
+    <li class="active" data-target="moon">moon</li>
+    <li data-target="mars">mars</li>
+    <li data-target="europa">europa</li>
+    <li data-target="titan">titan</li>
+  </ul>
+</div>
+
+<div class="destination-slides">
+  <div class="slide active" id="moon">
+    <img src="images/moon.jpg" alt="Moon">
+    <h1>MOON</h1>
+    <p>See our planet as you’ve never seen it before. A relaxing trip to regain perspective. Visit Luna 2 and Apollo 11 landing sites.</p>
+    <ul>
+      <li><p>AVG. DISTANCE</p><p>384,400 km</p></li>
+      <li><p>Est. travel time</p><p>3 days</p></li>
+    </ul>
+  </div>
+
+  <div class="slide" id="mars">
+    <img src="images/mars.jpg" alt="Mars">
+    <h1>MARS</h1>
+    <p>The Red Planet awaits you! Explore Olympus Mons and Valles Marineris while enjoying a unique adventure.</p>
+    <ul>
+      <li><p>AVG. DISTANCE</p><p>225 million km</p></li>
+      <li><p>Est. travel time</p><p>9 months</p></li>
+    </ul>
+  </div>
+
+  <div class="slide" id="europa">
+    <img src="images/europa.jpg" alt="Europa">
+    <h1>EUROPA</h1>
+    <p>Discover the icy surface of Jupiter’s moon and imagine the oceans hidden beneath its crust.</p>
+    <ul>
+      <li><p>AVG. DISTANCE</p><p>628 million km</p></li>
+      <li><p>Est. travel time</p><p>6 years</p></li>
+    </ul>
+  </div>
+
+  <div class="slide" id="titan">
+    <img src="images/titan.jpg" alt="Titan">
+    <h1>TITAN</h1>
+    <p>Experience Saturn’s largest moon with its thick atmosphere and methane lakes.</p>
+    <ul>
+      <li><p>AVG. DISTANCE</p><p>1.4 billion km</p></li>
+      <li><p>Est. travel time</p><p>7 years</p></li>
+    </ul>
+  </div>
+</div>
+  <script src="doc.js"> </script>
+</main>
+</body>
+</html>
